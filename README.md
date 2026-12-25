@@ -1,7 +1,7 @@
 <a href="https://aakashpai.com">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./name-dark.svg" />
-    <img src="./name-light.svg" width="720" alt="Aakash Pai. The full stop is circled and marked 24 × 24, the smallest a tap target should be." />
+    <img src="./name-light.svg" width="720" alt="Aakash Pai" />
   </picture>
 </a>
 
