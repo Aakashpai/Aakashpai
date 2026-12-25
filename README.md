@@ -1,7 +1,7 @@
 <a href="https://aakashpai.com">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./name-dark.svg" />
-    <img src="./name-light.svg" width="720" alt="Aakash Pai" />
+    <img src="./name-light.svg" width="720" alt="Aakash Pai. Frontend developer. React, TypeScript, accessibility and UI tooling. HowNow, Mumbai." />
   </picture>
 </a>
 
