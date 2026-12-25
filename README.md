@@ -9,11 +9,15 @@ I work at [HowNow](https://hownow.com) in Mumbai. My work code is private, so th
 
 ### Things I've built
 
-- **[ui-assert](https://github.com/Aakashpai/ui-assert)** opens a page in a real browser and lists what's wrong: colours that skip the design tokens, layout that overflows, tap targets under 24 × 24, and whatever axe finds. It runs from the command line, in CI, or as an MCP server for coding agents. On [npm](https://www.npmjs.com/package/ui-assert).
-- **[Kitty](https://github.com/Aakashpai/kitty)** splits trip expenses for a group and still opens with no signal. Each expense stays in the currency it was spent in, and passports go in a vault that is encrypted in the browser. [Open the sample trip](https://expense.aakashpai.com)
-- **[Jot](https://github.com/Aakashpai/jot)** turns speech into notes in Hindi, English or a mix. Whisper runs in the browser, so the audio never leaves the device. [Try it](https://jot.aakashpai.com)
-- **[Kick Lane](https://github.com/Aakashpai/kick-lane)** is a 3D motorbike brawl racer in the browser. The world, the sound and the music are generated in code, and a finished run fits in a link so a friend can race your ghost. [Play it](https://kick-lane.roadrash.workers.dev)
-- **[Browser tools](https://tools.aakashpai.com)** are twelve small utilities for PDFs, images, audio, QR codes and more. Nothing is uploaded.
+<p>
+<a href="https://github.com/Aakashpai/ui-assert"><picture><source media="(prefers-color-scheme: dark)" srcset="./shots/ui-assert-dark.png" /><img src="./shots/ui-assert-light.png" width="98.5%" alt="ui-assert. Opens a page in a real browser and lists what's wrong. Below it, the terminal output of a run against tools.aakashpai.com: tokens, layout and accessibility all ok, PASS." /></picture></a><br />
+<a href="https://expense.aakashpai.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./shots/kitty-dark.png" /><img src="./shots/kitty-light.png" width="49%" alt="Kitty. Splits trip expenses for a group. Below it, the sample South Korea trip with its totals, shares and budget." /></picture></a>
+<a href="https://jot.aakashpai.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./shots/jot-dark.png" /><img src="./shots/jot-light.png" width="49%" alt="Jot. Turns speech into notes in Hindi, English or a mix. Below it, the first screen: voice notes that never leave this device, 0 bytes sent." /></picture></a><br />
+<a href="https://kick-lane.roadrash.workers.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./shots/kick-lane-dark.png" /><img src="./shots/kick-lane-light.png" width="49%" alt="Kick Lane. A 3D motorbike brawl racer in the browser. Below it, a race on a coast road at sunset." /></picture></a>
+<a href="https://tools.aakashpai.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./shots/tools-dark.png" /><img src="./shots/tools-light.png" width="49%" alt="Browser tools. Twelve small utilities for PDFs, images, audio and more. Below it, the grid of tool cards." /></picture></a>
+</p>
+
+Source: [ui-assert](https://github.com/Aakashpai/ui-assert) ([npm](https://www.npmjs.com/package/ui-assert)) · [Kitty](https://github.com/Aakashpai/kitty) · [Jot](https://github.com/Aakashpai/jot) · [Kick Lane](https://github.com/Aakashpai/kick-lane)
 
 ### What I work with
 
