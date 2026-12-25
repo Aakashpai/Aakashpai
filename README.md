@@ -12,6 +12,7 @@ I work at [HowNow](https://hownow.com) in Mumbai. My work code is private, so th
 - **[ui-assert](https://github.com/Aakashpai/ui-assert)** opens a page in a real browser and lists what's wrong: colours that skip the design tokens, layout that overflows, tap targets under 24 × 24, and whatever axe finds. It runs from the command line, in CI, or as an MCP server for coding agents. On [npm](https://www.npmjs.com/package/ui-assert).
 - **[Kitty](https://github.com/Aakashpai/kitty)** splits trip expenses for a group and still opens with no signal. Each expense stays in the currency it was spent in, and passports go in a vault that is encrypted in the browser. [Open the sample trip](https://expense.aakashpai.com)
 - **[Jot](https://github.com/Aakashpai/jot)** turns speech into notes in Hindi, English or a mix. Whisper runs in the browser, so the audio never leaves the device. [Try it](https://jot.aakashpai.com)
+- **[Kick Lane](https://github.com/Aakashpai/kick-lane)** is a 3D motorbike brawl racer in the browser. The world, the sound and the music are generated in code, and a finished run fits in a link so a friend can race your ghost. [Play it](https://kick-lane.roadrash.workers.dev)
 - **[Browser tools](https://tools.aakashpai.com)** are twelve small utilities for PDFs, images, audio, QR codes and more. Nothing is uploaded.
 
 ### What I work with
