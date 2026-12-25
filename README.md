@@ -1,7 +1,7 @@
 <a href="https://aakashpai.com">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./name-dark.svg" />
-    <img src="./name-light.svg" width="720" alt="Aakash Pai. Frontend developer. React, TypeScript, accessibility and UI tooling. HowNow, Mumbai." />
+    <img src="./name-light.svg" width="720" alt="The name Aakash Pai, with Pai outlined the way a browser inspector highlights an element. Its tooltip reads: span.surname, 236 by 128. Role: Frontend developer. Stack: React, TypeScript." />
   </picture>
 </a>
 
