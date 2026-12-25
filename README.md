@@ -18,7 +18,7 @@ I'm a frontend developer at [HowNow](https://hownow.com) in Mumbai, working in R
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./stack-dark.svg" />
-  <img src="./stack-light.svg" width="720" alt="What I work with. Every day: React and TypeScript. Most weeks: Vite, Next.js, CSS Modules, and Playwright, underlined by hand with the note: in a real browser. When the job needs it: TanStack Query, Storybook, Vitest, axe and Vercel." />
+  <img src="./stack-light.svg" width="720" alt="What I work with. React and TypeScript first. Build: JavaScript, Next.js, Vue, Redux, TanStack Query, Vite, Zod. Style and motion: HTML, CSS, Tailwind, CSS Modules, SCSS, Styled Components, Storybook, Motion, GSAP, Lenis. Test: Playwright, Vitest, axe, ESLint. In the browser: WebGPU, Transformers.js, Web Workers. Backend and data: Node.js, Express, Ruby on Rails, REST APIs, SQL, SQLite on Turso, MongoDB, Firebase. Ship: Git, GitHub Actions, npm, Vercel, Cloudflare R2, Linux. Coding agents: Claude Code, Codex, GitHub Copilot, MCP." />
 </picture>
 
 [aakashpai.com](https://aakashpai.com) · [Resume](https://aakashpai.com/resume) · [LinkedIn](https://in.linkedin.com/in/aakashpai) · [Email](mailto:aakashpai22@gmail.com)
