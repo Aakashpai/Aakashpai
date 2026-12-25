@@ -5,7 +5,7 @@
   </picture>
 </a>
 
-I'm a frontend developer at [HowNow](https://hownow.com) in Mumbai, working in React and TypeScript. My work code is private, so this page is what you can read: the things I build on my own, and fixes that shipped in libraries I use.
+I'm a frontend developer at [HowNow](https://hownow.com) in Mumbai, working in React and TypeScript. My work code is private, so this page is what you can read: the things I build on my own.
 
 ### Things I've built
 
@@ -14,16 +14,11 @@ I'm a frontend developer at [HowNow](https://hownow.com) in Mumbai, working in R
 - **[Jot](https://jot.aakashpai.com)** turns speech into notes in Hindi, English or a mix. Whisper runs in the browser, so the audio never leaves the device.
 - **[Browser tools](https://tools.aakashpai.com)** are twelve small utilities for PDFs, images, audio, QR codes and more. Nothing is uploaded.
 
-### Shipped upstream
+### What I work with
 
-- **react-toastify [11.2.0](https://github.com/fkhadra/react-toastify/releases/tag/v11.2.0)**: your own CSS variables override the default theme again, without `!important`. [#1295](https://github.com/fkhadra/react-toastify/pull/1295)
-- **Agentation [3.1.0](https://github.com/benjitaylor/agentation/releases/tag/v3.1.0)**: screen readers can name the toolbar's buttons ([#212](https://github.com/benjitaylor/agentation/pull/212)), typing on the page no longer triggers shortcuts while the toolbar is closed ([#210](https://github.com/benjitaylor/agentation/pull/210)), and picking an element no longer also clicks it ([#208](https://github.com/benjitaylor/agentation/pull/208)).
-
-<sub>GitHub lists these PRs as closed because the maintainers brought them in through their own pull requests. Each thread says so.</sub>
-
-### In review
-
-- [date-fns](https://github.com/date-fns/date-fns/pull/4425): four months that failed to parse in Japanese Hiragana now parse
-- [react-toastify](https://github.com/fkhadra/react-toastify/pull/1302): toasts stack separately in each position, newest in front
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./stack-dark.svg" />
+  <img src="./stack-light.svg" width="720" alt="What I work with. Every day: React and TypeScript. Most weeks: Vite, Next.js, CSS Modules, and Playwright, underlined by hand with the note: in a real browser. When the job needs it: TanStack Query, Storybook, Vitest, axe and Vercel." />
+</picture>
 
 [aakashpai.com](https://aakashpai.com) · [Resume](https://aakashpai.com/resume) · [LinkedIn](https://in.linkedin.com/in/aakashpai) · [Email](mailto:aakashpai22@gmail.com)
